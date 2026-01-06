@@ -1,0 +1,4 @@
+echo torch>=2.0.0 > requirements.txt
+echo torchvision>=0.15.0 >> requirements.txt
+echo transformers>=4.30.0 >> requirements.txt
+echo Pillow>=9.0.0 >> requirements.txt
